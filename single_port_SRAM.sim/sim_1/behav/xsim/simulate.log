@@ -1,0 +1,10 @@
+Time resolution is 1 ps
+
+Time: 5 ns Started: 5 ns Scope: /tb_single_port_SRAM File: D:/VIVADO/single_port_SRAM/single_port_SRAM.srcs/sim_1/new/testbench_sp_SRAM.sv Line:179
+Error: [5000] SVA_violation: we_n changed at posedge
+Time: 5 ns  Iteration: 0  Process: /tb_single_port_SRAM//tb_single_port_SRAM  Scope: tb_single_port_SRAM  File: D:/VIVADO/single_port_SRAM/single_port_SRAM.srcs/sim_1/new/testbench_sp_SRAM.sv Line: 180
+[35000] --- Deterministic test start
+
+Time: 45 ns Started: 45 ns Scope: /tb_single_port_SRAM File: D:/VIVADO/single_port_SRAM/single_port_SRAM.srcs/sim_1/new/testbench_sp_SRAM.sv Line:179
+Error: [45000] SVA_violation: we_n changed at posedge
+Time: 45 ns  Iteration: 0  Process: /tb_single_port_SRAM//tb_single_port_SRAM  Scope: tb_single_port_SRAM  File: D:/VIVADO/single_port_SRAM/single_port_SRAM.srcs/sim_1/new/testbench_sp_SRAM.sv Line: 180

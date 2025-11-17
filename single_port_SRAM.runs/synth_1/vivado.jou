@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Mon Nov 17 17:12:08 2025
+# Process ID         : 18584
+# Current directory  : D:/VIVADO/single_port_SRAM/single_port_SRAM.runs/synth_1
+# Command line       : vivado.exe -log single_port_SRAM.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source single_port_SRAM.tcl
+# Log file           : D:/VIVADO/single_port_SRAM/single_port_SRAM.runs/synth_1/single_port_SRAM.vds
+# Journal file       : D:/VIVADO/single_port_SRAM/single_port_SRAM.runs/synth_1\vivado.jou
+# Running On         : Galaxy
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : AMD Ryzen 7 7435HS                             
+# CPU Frequency      : 3094 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 16989 MB
+# Swap memory        : 11274 MB
+# Total Virtual      : 28264 MB
+# Available Virtual  : 9144 MB
+#-----------------------------------------------------------
+source single_port_SRAM.tcl -notrace

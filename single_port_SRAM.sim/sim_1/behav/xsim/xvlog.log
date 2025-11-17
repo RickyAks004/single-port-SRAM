@@ -1,0 +1,3 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/VIVADO/single_port_SRAM/single_port_SRAM.srcs/sim_1/new/testbench_sp_SRAM.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_single_port_SRAM
+WARNING: [VRFC 10-3380] identifier 'we_n_prev' is used before its declaration [D:/VIVADO/single_port_SRAM/single_port_SRAM.srcs/sim_1/new/testbench_sp_SRAM.sv:62]
